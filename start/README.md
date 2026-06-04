@@ -4,7 +4,7 @@
 
 ## Overview
 
-PulseClinic.IntakeApi is a demo ASP.NET Core Web API (.NET 9) built for Udemy Section 8: "Input Validation & Injection Defense". This is the **Start** project that contains various security vulnerabilities for educational purposes.
+PulseClinic.IntakeApi is a demo ASP.NET Core Web API (.NET 9) built for "Input Validation & Injection Defense". This is the **Start** project that contains various security vulnerabilities for educational purposes.
 
 ## Purpose
 
@@ -209,7 +209,7 @@ This project is for educational purposes only. Use at your own risk.
 ## Support
 
 For questions about the course content, please refer to:
-- The Udemy course Q&A section
+- The course Q&A section
 - [docs/Section8-Runbook.md](docs/Section8-Runbook.md) for detailed attack examples
 
 ---
